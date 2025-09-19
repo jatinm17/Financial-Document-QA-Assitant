@@ -1,0 +1,10 @@
+streamlit
+pdfplumber
+pandas
+openpyxl
+xlrd
+sentence-transformers
+faiss-cpu
+requests
+numpy
+python-dotenv
